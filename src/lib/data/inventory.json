@@ -1,0 +1,16 @@
+{
+  "phones": [
+    { "name": "Nova X Pro", "skuPrefix": "NX" },
+    { "name": "Nova X Lite", "skuPrefix": "NL" },
+    { "name": "Pulse 5G", "skuPrefix": "P5" },
+    { "name": "Pulse SE", "skuPrefix": "P4" },
+    { "name": "Orbit Fold", "skuPrefix": "OF" }
+  ],
+  "accessories": [
+    { "name": "FastCharge 65W Adapter", "skuPrefix": "AC" },
+    { "name": "Nova Shield Case", "skuPrefix": "SC" },
+    { "name": "Pulse Wireless Buds", "skuPrefix": "WB" },
+    { "name": "Orbit Stylus 2", "skuPrefix": "ST" },
+    { "name": "UDEC PowerBank 20K", "skuPrefix": "PB" }
+  ]
+}
